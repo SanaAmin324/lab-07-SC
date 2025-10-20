@@ -1,0 +1,29 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JSON processing library (javax.json)
+    implementation 'org.glassfish:javax.json:1.1.4'
+
+    // JUnit for testing
+    testImplementation 'junit:junit:4.13.2'
+
+    // Optional: if you actually need Guava, keep this. Otherwise you can remove it.
+    implementation 'com.google.guava:guava:32.1.2-jre'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+application {
+    // Change this if your real main class is different
+    mainClass = 'org.example.App'
+}
